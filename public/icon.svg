@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#065f46;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#047857;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fde047;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#eab308;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ca8a04;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.25" />
+    </filter>
+  </defs>
+
+  <!-- Background Rounded Squircle -->
+  <rect width="512" height="512" rx="112" fill="url(#grad1)" />
+
+  <!-- Subtle Islamic star pattern decorative ring -->
+  <circle cx="256" cy="256" r="210" fill="none" stroke="#34d399" stroke-width="2" stroke-opacity="0.25" stroke-dasharray="8 8" />
+  <circle cx="256" cy="256" r="185" fill="none" stroke="#fde047" stroke-width="1.5" stroke-opacity="0.3" />
+
+  <!-- Card / Shield Body -->
+  <g filter="url(#shadow)">
+    <!-- Digital Card Base -->
+    <rect x="106" y="146" width="300" height="190" rx="24" fill="#064e3b" stroke="#34d399" stroke-width="3" stroke-opacity="0.5" />
+    
+    <!-- Chip -->
+    <rect x="136" y="180" width="54" height="42" rx="8" fill="url(#goldGrad)" />
+    <line x1="136" y1="201" x2="190" y2="201" stroke="#854d0e" stroke-width="2" />
+    <line x1="163" y1="180" x2="163" y2="222" stroke="#854d0e" stroke-width="2" />
+
+    <!-- RFID Waves -->
+    <path d="M 215 190 A 20 20 0 0 1 215 212" fill="none" stroke="#a7f3d0" stroke-width="3" stroke-linecap="round" />
+    <path d="M 225 183 A 30 30 0 0 1 225 219" fill="none" stroke="#a7f3d0" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Dome / Crescent Accent at card bottom -->
+    <path d="M 330 300 C 330 250, 370 250, 370 300 Z" fill="url(#goldGrad)" opacity="0.8" />
+    <circle cx="350" cy="245" r="5" fill="#fde047" />
+
+    <!-- Card Brand Text -->
+    <text x="136" y="305" font-family="sans-serif" font-weight="800" font-size="20" fill="#ffffff" letter-spacing="1.5">SANTRIPAY</text>
+    <text x="136" y="322" font-family="sans-serif" font-weight="500" font-size="11" fill="#6ee7b7">PORTAL WALI SANTRI</text>
+  </g>
+
+  <!-- Islamic Dome Minaret Emblem overlay top center -->
+  <path d="M 256 95 C 248 115 230 135 230 155 L 282 155 C 282 135 264 115 256 95 Z" fill="url(#goldGrad)" />
+  <circle cx="256" cy="85" r="7" fill="#fde047" />
+
+  <!-- Bottom Floating Badge: Parent Care -->
+  <g transform="translate(186, 370)">
+    <rect width="140" height="34" rx="17" fill="#10b981" />
+    <text x="70" y="22" font-family="sans-serif" font-weight="700" font-size="13" fill="#ffffff" text-anchor="middle">MONITORING</text>
+  </g>
+</svg>

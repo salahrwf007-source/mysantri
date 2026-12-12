@@ -1,0 +1,7 @@
+{
+  "name": "SantriPay Wali - Portal Monitoring Santri",
+  "description": "Portal mobile PWA khusus Wali Santri: monitoring dompet digital, riwayat transaksi kantin POS, mutasi saldo uang saku, dan kedisiplinan/denda santri pesantren.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
